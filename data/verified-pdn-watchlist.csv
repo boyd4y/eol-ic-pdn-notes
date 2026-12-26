@@ -1,0 +1,33 @@
+MPN,Manufacturer,PDN_Notice,Family,Package,Lifecycle_Status,Drop_In_Replacement,Counterfeit_Risk,Reference_URL
+CY7C68013A-56PVXC,Infineon (Cypress),PD_314_24,EZ-USB FX2LP USB 2.0 MCU,SSOP-56,Obsolete (LTD Sep 2025),None (FX3/FX2G3 require redesign),High,https://shortageic.com/parts/infineon/cy7c68013a-56pvxc
+CY7C68013A-56LTXC,Infineon (Cypress),PD_314_24,EZ-USB FX2LP USB 2.0 MCU,VQFN-56,Obsolete (LTD Sep 2025),None,High,https://shortageic.com/parts/infineon/cy7c68013a-56ltxc
+CY7C68013A-56LTXI,Infineon (Cypress),PD_314_24,EZ-USB FX2LP USB 2.0 MCU (Ind),VQFN-56,Obsolete (LTD Sep 2025),None,Critical (remarking target),https://shortageic.com/parts/infineon/cy7c68013a-56ltxi
+CY7C68013A-100AXC,Infineon (Cypress),PD_314_24,EZ-USB FX2LP USB 2.0 MCU,TQFP-100,Obsolete (LTD Sep 2025),None,High,https://shortageic.com/parts/infineon/cy7c68013a-100axc
+CY7C68013A-100AXI,Infineon (Cypress),PD_314_24,EZ-USB FX2LP USB 2.0 MCU (Ind),TQFP-100,Obsolete (LTD Sep 2025),None,Critical (remarking target),https://shortageic.com/parts/infineon/cy7c68013a-100axi
+CY7C68013A-128AXC,Infineon (Cypress),PD_314_24,EZ-USB FX2LP USB 2.0 MCU,TQFP-128,Obsolete (LTD Sep 2025),None,High,https://shortageic.com/parts/infineon/cy7c68013a-128axc
+CY7C68014A-56LTXC,Infineon (Cypress),PD_314_24,EZ-USB FX2LP Low-Power MCU,VQFN-56,Obsolete (LTD Sep 2025),None,High,https://shortageic.com/parts/infineon/cy7c68014a-56ltxc
+CY2302SXI-1,Infineon (Cypress),PDN_295_25,Zero-Delay Clock Buffer (Ind),SOIC-8,Obsolete (LTB Apr 2026 / LTD Oct 2026),Check package/skew carefully,Medium,https://shortageic.com/parts/infineon/cy2302sxi-1
+CY2304NZSXI-1,Infineon (Cypress),PDN_295_25,4-Output Clock Buffer (Ind),SOIC-8,Obsolete (LTB Apr 2026 / LTD Oct 2026),Check package/skew carefully,Medium,https://shortageic.com/parts/infineon/cy2304nzsxi-1
+TLE6250G,Infineon Technologies,PD_205_23,High-Speed Automotive CAN Transceiver,SOIC-8,Obsolete,TLE9350 family (verify EMC/ECU),High,https://shortageic.com/parts/infineon/tle6250g
+TLE6250GV33,Infineon Technologies,PD_205_23,3.3V-IO Automotive CAN Transceiver,SOIC-8,Obsolete,TLE9350 family (verify EMC/ECU),High,https://shortageic.com/parts/infineon/tle6250gv33
+CY8C29466-24PXI,Infineon (Cypress),PCN115096,PSoC 1 Mixed-Signal Array,PDIP-28,Obsolete,None (requires redesign),High,https://shortageic.com/parts/infineon/cy8c29466-24pxi
+XC9572XL-10VQG44C,AMD / Xilinx,XCN23009,XC9500XL 72-Macrocell CPLD,VQFP-44,Obsolete (LTS Dec 2024),None,Critical (pulled/locked CPLDs),https://shortageic.com/parts/amd-xilinx/xc9572xl-10vqg44c
+XC9572XL-10VQG44I,AMD / Xilinx,XCN23009,XC9500XL 72-Macrocell CPLD (Ind),VQFP-44,Obsolete (LTS Dec 2024),None,Critical (pulled/remarked CPLDs),https://shortageic.com/parts/amd-xilinx/xc9572xl-10vqg44i
+XC95144XL-10TQG100C,AMD / Xilinx,XCN23009,XC9500XL 144-Macrocell CPLD,TQFP-100,Obsolete (LTS Dec 2024),None,Critical (pulled/locked CPLDs),https://shortageic.com/parts/amd-xilinx/xc95144xl-10tqg100c
+XC95144XL-10TQG100I,AMD / Xilinx,XCN23009,XC9500XL 144-Macrocell CPLD (Ind),TQFP-100,Obsolete (LTS Dec 2024),None,Critical (pulled/remarked CPLDs),https://shortageic.com/parts/amd-xilinx/xc95144xl-10tqg100i
+XC95288XL-10TQG144I,AMD / Xilinx,XCN23009,XC9500XL 288-Macrocell CPLD (Ind),TQFP-144,Obsolete (LTS Dec 2024),None,Critical (pulled/remarked CPLDs),https://shortageic.com/parts/amd-xilinx/xc95288xl-10tqg144i
+XC2C64A-7VQG44I,AMD / Xilinx,XCN23009,CoolRunner-II 64-Macrocell CPLD (Ind),VQFP-44,Obsolete (LTS Dec 2024),None,Critical (JTAG blank-check req),https://shortageic.com/parts/amd-xilinx/xc2c64a-7vqg44i
+XC2S50-5PQG208I,AMD / Xilinx,XCN23009,Spartan-II 50K-Gate FPGA (Ind),PQFP-208,Obsolete (LTS Dec 2024),None,Critical (coplanarity/pulls),https://shortageic.com/parts/amd-xilinx/xc2s50-5pqg208i
+XC2S100-5PQG208I,AMD / Xilinx,XCN23009,Spartan-II 100K-Gate FPGA (Ind),PQFP-208,Obsolete (LTS Dec 2024),None,Critical,https://shortageic.com/parts/amd-xilinx/xc2s100-5pqg208i
+XC2S200-5PQG208I,AMD / Xilinx,XCN23009,Spartan-II 200K-Gate FPGA (Ind),PQFP-208,Obsolete (LTS Dec 2024),None,Critical (density up-marking),https://shortageic.com/parts/amd-xilinx/xc2s200-5pqg208i
+XC2S200-5FGG456I,AMD / Xilinx,XCN23009,Spartan-II 200K-Gate BGA FPGA (Ind),FBGA-456,Obsolete (LTS Dec 2024),None,Critical (BGA re-balling),https://shortageic.com/parts/amd-xilinx/xc2s200-5fgg456i
+XC3S200A-4VQG100I,AMD / Xilinx,XCN23009,Spartan-3A 200K-Gate FPGA (Ind),VQFP-100,Obsolete (LTS Dec 2024),None,Critical,https://shortageic.com/parts/amd-xilinx/xc3s200a-4vqg100i
+XC3S700A-4FGG484I,AMD / Xilinx,XCN23009,Spartan-3A 700K-Gate BGA FPGA (Ind),FBGA-484,Obsolete (LTS Dec 2024),None,Critical (BGA X-Ray req),https://shortageic.com/parts/amd-xilinx/xc3s700a-4fgg484i
+XC3S700AN-4FGG484I,AMD / Xilinx,XCN23009,Spartan-3AN Non-Volatile FPGA (Ind),FBGA-484,Obsolete (LTS Dec 2024),None,Critical (internal flash pulls),https://shortageic.com/parts/amd-xilinx/xc3s700an-4fgg484i
+XC3S1200E-4FGG320I,AMD / Xilinx,XCN23009,Spartan-3E 1.2M-Gate BGA FPGA (Ind),FBGA-320,Obsolete (LTS Dec 2024),None,Critical (BGA X-Ray req),https://shortageic.com/parts/amd-xilinx/xc3s1200e-4fgg320i
+XC3S1400A-4FGG484I,AMD / Xilinx,XCN23009,Spartan-3A 1.4M-Gate BGA FPGA (Ind),FBGA-484,Obsolete (LTS Dec 2024),None,Critical (BGA X-Ray req),https://shortageic.com/parts/amd-xilinx/xc3s1400a-4fgg484i
+XC3SD1800A-4FGG676I,AMD / Xilinx,XCN23009,Spartan-3A DSP 1.8M-Gate FPGA (Ind),FBGA-676,Obsolete (LTS Dec 2024),None,Critical (BGA X-Ray req),https://shortageic.com/parts/amd-xilinx/xc3sd1800a-4fgg676i
+ADSP-21065LKSZ-264,Analog Devices,PDN 24_0080,32-Bit SHARC Floating-Point DSP,MQFP-208,Obsolete,None (requires DSP redesign),Critical (coplanarity/remarking),https://shortageic.com/parts/analog-devices/adsp-21065lksz-264
+ADSP-21065LCWZ-240,Analog Devices,PDN 24_0080,32-Bit SHARC Floating-Point DSP (BGA),PBGA-196,Obsolete,None,Critical (BGA X-Ray req),https://shortageic.com/parts/analog-devices/adsp-21065lcwz-240
+ADSP-2181BSTZ-133,Analog Devices,PDN 16_0050,16-Bit Fixed-Point DSP,LQFP-100,Obsolete,None,High,https://shortageic.com/parts/analog-devices/adsp-2181bstz-133
+LM3S6965-IQC50-A2,Texas Instruments,PCN 20140630000,Stellaris Cortex-M3 Ethernet MCU,LQFP-100,Obsolete,None (Tiva TM4C requires redesign),High,https://shortageic.com/parts/texas-instruments/lm3s6965-iqc50-a2
